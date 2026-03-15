@@ -1,0 +1,6 @@
+# Cấu hình phân luồng LLM (gpt-4o-mini, o1-preview, v.v.)
+# Định tuyến các tác vụ để tối ưu chi phí và tốc độ bằng hệ sinh thái Google Gemini
+models:
+  fast_task: "gemini-2.5-flash" # Siêu nhanh, rẻ, cực tốt để parse dữ liệu và đọc tin tức
+  deep_reasoning_task: "gemini-2.5-pro" # Mô hình mạnh nhất cho suy luận logic sâu và lập trình
+  coder_task: "gemini-2.5-flash"

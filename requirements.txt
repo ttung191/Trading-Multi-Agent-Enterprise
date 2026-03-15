@@ -1,0 +1,8 @@
+pydantic
+scipy
+numpy
+pandas
+google-genai
+python-dotenv
+chromadb
+ccxt

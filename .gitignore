@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+data/market_ticks/*
+generated_bots/*.py

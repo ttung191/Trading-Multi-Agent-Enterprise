@@ -1,0 +1,5 @@
+# Cấu hình ngưỡng rủi ro (Max Drawdown, Position Size)
+risk_limits:
+  max_drawdown_pct: 15.0 # Ngừng giao dịch nếu tài khoản âm 15%
+  max_position_size_pct: 5.0 # Không vào lệnh nào quá 5% vốn
+  min_risk_reward_ratio: 1.5 # Bắt buộc tỷ lệ TP/SL phải lớn hơn 1.5
